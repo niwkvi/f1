@@ -16,3 +16,7 @@ uv run kaggle datasets download jtrotman/formula-1-race-data -p data --unzip
 uv sync
 uv run --with jupyterlab jupyter lab notebooks/eda.ipynb
 ```
+
+## Author
+
+- Natalya Inichkina
